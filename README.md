@@ -41,8 +41,7 @@ It also includes:
 
 | Launch date | Product                                                                                                                             | Tagline                                                             | `POTD` | `POTW` | `POTM` |
 | ----------- | ----------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- | -- | -- | -- |
-| `26-12-04` | [CreateOS Sandbox OSS](https://www.producthunt.com/products/createos/launches/createos-sandbox-oss)                                  | Open-source sandboxes for AI agents. Fast and secure.
-                        | #3 |
+| `26-12-04` | [CreateOS Sandbox OSS](https://www.producthunt.com/products/createos/launches/createos-sandbox-oss)                                  | Open-source sandboxes for AI agents. Fast and secure.             | #3 |
 | `26-11-24` | [distribution.dev](https://www.producthunt.com/products/distribution-dev/launches/distribution-dev)                                  | Advertise to developers on many sites with one campaign            | #1 |
 | `26-11-13` | [Filament by Galaxy](https://www.producthunt.com/products/galaxy/launches/filament-by-galaxy)                                        | Move data using your terminal or agent. Fast & open source.     | #2 | #9 |
 | `26-11-09` | [Arcjet AI security models](https://www.producthunt.com/products/arcjet/launches/arcjet-ai-security-models)                          | A family of custom-trained security models for coding agents       | #4 |
