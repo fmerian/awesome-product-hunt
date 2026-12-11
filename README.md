@@ -41,6 +41,8 @@ It also includes:
 
 | Launch date | Product                                                                                                                             | Tagline                                                             | `POTD` | `POTW` | `POTM` |
 | ----------- | ----------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- | -- | -- | -- |
+| `2026-12-10` | [Kilo Desktop](https://www.producthunt.com/products/kilocode/launches/kilo-desktop)                                                | Run coding agents side by side in one window
+                        | #2 |
 | `26-12-06` | [Rex by Superlogical](https://www.producthunt.com/products/superlogical/launches/rex-by-superlogical)                                | The magical, modern terminal                                        | #5 |
 | `26-12-04` | [Otari by Mozilla AI](https://www.producthunt.com/products/mozilla-ai/launches/otari-by-mozilla-ai)                                  | Every model and tool your agents need                               | #3 | #9 |
 | `26-12-03` | [CreateOS Sandbox OSS](https://www.producthunt.com/products/createos/launches/createos-sandbox-oss)                                  | Open-source sandboxes for AI agents. Fast and secure.             | #3 |
