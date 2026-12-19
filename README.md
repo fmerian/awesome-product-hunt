@@ -203,6 +203,8 @@ It also includes:
 
 ## Tools
 
+- [LaunchFilter](https://launchfilter.com) - Curated database of 400+ AI & SaaS launch directories with live DR, traffic, and no-badge filters.
+
 > Helpful products for your launch. Found in [this playbook](https://git.new/meow/guide).
 
 - [Product Hunt MCP](https://producthunt.com/mcp/install) - Launch and discover new products from your AI tools.
