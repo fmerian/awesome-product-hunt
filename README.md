@@ -212,6 +212,7 @@ It also includes:
 - [Screen Studio](https://meooow.link/screen-studio) - Beautiful screen recordings.
 - [unfair.so](https://meooow.link/unfair) - Creator marketing campaigns in minutes.
 - [Dub.co](https://meooow.link/dub) - Create short, memorable URLs, and track conversion.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 [Back to top ↑](#contents)
 
