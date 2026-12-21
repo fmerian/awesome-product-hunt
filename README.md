@@ -41,9 +41,11 @@ It also includes:
 
 | Launch date | Product                                                                                                                             | Tagline                                                             | `POTD` | `POTW` | `POTM` |
 | ----------- | ----------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- | -- | -- | -- |
+| `26-12-18` | [Revolte 2.0](https://www.producthunt.com/products/revolte/launches/revolte-2-0-3)                                                   | Your always-on software factory. You approve what ships.     | #1 | #5 |
 | `26-12-11` | [Altertable](https://www.producthunt.com/products/altertable/launches/altertable)                                                    | The agentic platform that puts your company data to work            | #2 | #6 |
 | `26-12-10` | [Kilo Desktop](https://www.producthunt.com/products/kilocode/launches/kilo-desktop)                                                  | Run coding agents side by side in one window                  | #2 | #3 |
 | `26-12-08` | [Evals by Agnost AI](https://www.producthunt.com/products/agnost-ai/launches/evals-by-agnost-ai)                                     | Self-maintaining evals for your AI agents                           | #2 |
+| `26-12-07` | [axel.md](https://www.producthunt.com/products/axel-3/launches/axel-md)                                                              | Agent orchestration in the terminal, designed for Rex        | #5 |
 | `26-12-06` | [Rex by Superlogical](https://www.producthunt.com/products/superlogical/launches/rex-by-superlogical)                                | The magical, modern terminal                                        | #5 |
 | `26-12-04` | [Otari by Mozilla AI](https://www.producthunt.com/products/mozilla-ai/launches/otari-by-mozilla-ai)                                  | Every model and tool your agents need                               | #3 | #9 |
 | `26-12-03` | [CreateOS Sandbox OSS](https://www.producthunt.com/products/createos/launches/createos-sandbox-oss)                                  | Open-source sandboxes for AI agents. Fast and secure.             | #3 |
