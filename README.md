@@ -215,6 +215,7 @@ It also includes:
 - [Screen Studio](https://meooow.link/screen-studio) - Beautiful screen recordings.
 - [unfair.so](https://meooow.link/unfair) - Creator marketing campaigns in minutes.
 - [Dub.co](https://meooow.link/dub) - Create short, memorable URLs, and track conversion.
+- [Canva](https://www.canva.com/) - Design launch assets such as thumbnails, gallery images, and social posts.
 
 [Back to top ↑](#contents)
 
