@@ -2,7 +2,7 @@
 
 So you want to contribute to this repo? Awesome!
 
-I welcome every contribution. To do so, please [open a Pull Request (PR)](https://github.com/fmerian/awesome-product-hunt/pulls).
+I'm looking for awesome launch examples. For suggestions, please [open a Pull Request (PR)](https://github.com/fmerian/awesome-product-hunt/pulls).
 
 I still do want to keep the quality of this repo, so I may not merge all PRs.
 
